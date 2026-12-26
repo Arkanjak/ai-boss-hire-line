@@ -1,7 +1,8 @@
 """One Line to Get Hired by an AI Boss.
 
 Writes the single entry line to entry.txt in MAKEFUN_OUTPUT_DIR
-(falling back to /output) and prints it.
+(falling back to /output) and prints it. The line owns a past
+hallucination, then proves the fix: docs, tests, shipping, logging.
 """
 
 import os
